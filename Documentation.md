@@ -55,7 +55,8 @@ The app also persists a list of laps, with the structure shown above, that have 
  [1] "num"              "seconds"          "minutes"          "maxMph"          
  [5] "maxKW"            "maxBhp"           "maxLateralG"      "maxAccelG"       
  [9] "maxBrakeG"        "maxBrakePedal"    "startChargePct"   "maxBrakeTempPct" 
-[13] "maxFrontInverter" "maxRearInverter"  "maxBatteryTemp"  
+[13] "maxFrontInverter" "maxRearInverter"  "maxBatteryTemp"   "minKW"
+[17] "avgThrottle"      "avgKW"            "maxSteerRate"     "maxThrottlePct"
  ```
  
- The code drops lap 0 (driving in the hot pit), splits the rest of the data into laps, filters out laps that don't start and end in the same place and cover the whole circuit, and calls plap on each to generate a row for each lap in the data frame, which is then sorted to have the fastest lap first. This is summarized in two tabs, one for speed and the other for temperature, and allows you to pick a lap to show on the map, and a plotting tab that lets you choose multiple laps and add more lines to the plot.
+ The code drops lap 0 (driving in the hot pit), splits the rest of the data into laps, filters out laps that don't start and end in the same place and cover the whole circuit, and calls plap on each to generate a row for each lap in the data frame, which is then sorted to have the fastest lap first. If this results in no laps, the file is processed without dropping any laps. This is summarized in several tabs metadata about the event, speed and temperature, and allows you to pick a lap to show on the map, and a plotting tab that lets you choose multiple laps and add more lines to the plot.
