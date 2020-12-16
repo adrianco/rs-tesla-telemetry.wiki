@@ -4,9 +4,10 @@ The code lives in one large app.R file, in five main sections:
 
 1. Imports of packages
 2. Global variables and constant initialization
-3. User interface definition
-4. Server definition
-5. Invocation of the server
+3. Lap processing to generate summaries and make a sorted list of good laps
+4. User interface definition
+5. Server definition
+6. Invocation of the server
 
 
 This is the header line for the csv
