@@ -14,7 +14,7 @@ This is the header line for the csv
 Lap,Elapsed Time (ms),Speed (MPH),Latitude (decimal),Longitude (decimal),Lateral Acceleration (m/s^2),Longitudinal Acceleration (m/s^2),Throttle Position (%),Brake Pressure (bar),Steering Angle (deg),Steering Angle Rate (deg/s),Yaw Rate (rad/s),Power Level (KW),State of Charge (%),Tire Pressure Front Left (bar),Tire Pressure Front Right (bar),Tire Pressure Rear Left (bar),Tire Pressure Rear Right (bar),Brake Temperature Front Left (% est.),Brake Temperature Front Right (% est.),Brake Temperature Rear Left (% est.),Brake Temperature Rear Right (% est.),Front Inverter Temp (%),Rear Inverter Temp (%),Battery Temp (%),Tire Slip Front Left (% est.),Tire Slip Front Right (% est.),Tire Slip Rear Left (% est.),Tire Slip Rear Right (% est.)
 ```
 
-Here are the names after reading into R
+Here are the names after reading into R, with a Distance calculation added, that is an accumulation of speed*time for each step
 ```
 > names(laps[[1]])
  [1] "Lap"                                   
@@ -46,6 +46,7 @@ Here are the names after reading into R
 [27] "Tire.Slip.Front.Right....est.."        
 [28] "Tire.Slip.Rear.Left....est.."          
 [29] "Tire.Slip.Rear.Right....est.."  
+[30] "Distance"
 ```
  
 The app also persists a list of laps, with the structure shown above, that have been collapsed so that each GPS point has averaged data (6-10 points) to reduce the size, and a summary data frame lapdf as shown below.
