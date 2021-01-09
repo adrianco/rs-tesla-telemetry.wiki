@@ -50,7 +50,7 @@ Here are the names after reading into R, with a Distance calculation added, that
 [30] "Distance"
 ```
  
-The app also persists a list of laps, with the structure shown above, that have been collapsed so that each GPS point has averaged data (6-10 points) to reduce the size, and a summary data frame lapdf as shown below.
+The app also persists a list of laps, with the structure shown above, that have been collapsed so that each GPS point has averaged data to reduce the size, and a summary data frame lapdf as shown below.
 
 ```
 > names(lapdf)
@@ -63,4 +63,4 @@ The app also persists a list of laps, with the structure shown above, that have 
  
  The code drops lap 0 (driving in the hot pit), splits the rest of the data into laps, filters out laps that don't start and end in the same place and cover the whole circuit, and calls plap on each to generate a row for each lap in the data frame, which is then sorted to have the fastest lap first. If this results in no laps, the file is processed without dropping any laps. This is summarized in several tabs: metadata about the event, speed and temperature, and allows you to pick a lap to show on the map, and a plotting tab that lets you choose multiple laps and add more lines to the plot. The lap data is also collapsed to an average for each GPS point, which speeds up plotting by reducing the data from 42Hz to 10Hz. The raw data, collapsed data, and summary data is persisted in the RStudio environment so that after a run, you can explore it interactively and develop new summary and plot ideas.
 
-Plots are setup so that the first metric chosen sets the plot axes and extents. Metrics are chosen from the summary table, and that is mapped back to underlying lap data. When a brush is created to focus on a section of the plot, the selected points from the first metric are highlighted on the map, and can be moved around the plot. Double click zooms in on the plot and resets the brush. The zoom out button doubles the size of the plotted area, and the reset axes button fits the plot to all the currently selected metrics.
+It should be fairly easy to adjust the metrics being summarized and plotted. Most of the complexity is to connect together the different UI elements so that changes in one place happen elsewhere.
