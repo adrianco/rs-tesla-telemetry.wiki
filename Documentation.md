@@ -1,6 +1,6 @@
 Documentation on how the code works, and how to change and extend it.
 
-The code lives in one large app.R file, in six main sections:
+The code lives in one large heavily commented app.R file, in six main sections:
 
 1. Imports of packages
 2. Global variables and constant initialization
