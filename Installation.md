@@ -1,0 +1,17 @@
+How to install rs-tesla-telemetry - see documentation wiki page for how to modify and contribute to the code.
+
+## MacOS Install
+
+You will need git, which is installed if you use Xcode, but that is huge, so it's easier to install homebrew and use that to get git.
+
+Open a Terminal window. Get homebrew by running the command shown at [https://brew.sh](https://brew.sh) it's a useful package installer for open source software.
+
+Then use homebrew to install git with the command `brew install git`
+
+Next get RStudio - the free open source desktop version from here [https://rstudio.com/products/rstudio/](https://rstudio.com/products/rstudio/)
+
+Then install RStudio, and connect it to github to pull the code from github.com/adrianco/rs-tesla-telemetry. Then run it from RStudio.
+
+## Windows Install
+
+Similar, but I don't have Windows to try it out on. It's been tested on Windows by someone else, so it works if you can get RStudio and git installed.
