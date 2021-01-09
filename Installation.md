@@ -1,4 +1,6 @@
-How to install rs-tesla-telemetry - see documentation wiki page for how to modify and contribute to the code.
+How to install rs-tesla-telemetry - see [documentation](https://github.com/adrianco/rs-tesla-telemetry/wiki/documentation) wiki page for how to modify and contribute to the code.
+
+Work is under way to make installation simpler and better documented, but for now, you have to load the free RStudio development tool and load the code from GitHub to run it.
 
 ## MacOS Install
 
