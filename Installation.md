@@ -14,6 +14,12 @@ Get homebrew by running the command shown at [https://brew.sh](https://brew.sh) 
 
 Then use homebrew to install git with the command `brew install git`
 
+## Windows Install
+
+Similar, but I don't have Windows to try it out on. It's been tested on Windows by someone else, so it works if you can get RStudio and git installed. Try this to install git https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-git then follow the MacOS install for RStudio.
+
+## RStudio Install
+
 Next get RStudio - the free desktop version from here [https://rstudio.com/products/rstudio/](https://rstudio.com/products/rstudio/)
 
 Then install RStudio, and open a new project from github to pull the code from http://github.com/adrianco/rs-tesla-telemetry.
@@ -26,8 +32,10 @@ Then install RStudio, and open a new project from github to pull the code from h
 
 [[screenshots/clonegitrepo.png]]
 
+## Open app.R and select browser
+
 Then open app.R and run it from RStudio, choosing the external option from the run menu, to open your web browser. Then adjust the web browser screen size and resolution until the UI looks good.
 
-## Windows Install
+[[screenshots/external.png]]
 
-Similar, but I don't have Windows to try it out on. It's been tested on Windows by someone else, so it works if you can get RStudio and git installed. Try this to install git https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-git then follow the MacOS install for RStudio.
+
