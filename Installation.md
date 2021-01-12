@@ -18,4 +18,4 @@ Then install RStudio, and connect it to github to pull the code from github.com/
 
 ## Windows Install
 
-Similar, but I don't have Windows to try it out on. It's been tested on Windows by someone else, so it works if you can get RStudio and git installed.
+Similar, but I don't have Windows to try it out on. It's been tested on Windows by someone else, so it works if you can get RStudio and git installed. Try this to install git https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-git then follow the MacOS install for RStudio.
