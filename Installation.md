@@ -18,7 +18,7 @@ Next get RStudio - the free desktop version from here [https://rstudio.com/produ
 
 Then install RStudio, and open a new project from github to pull the code from http://github.com/adrianco/rs-tesla-telemetry.
 
-[[screenshots/newproject.png]]
+!([[screenshots/newproject.png]])
 
 ![version control](screenshots/versioncontrol.png)
 
