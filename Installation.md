@@ -18,13 +18,13 @@ Next get RStudio - the free desktop version from here [https://rstudio.com/produ
 
 Then install RStudio, and open a new project from github to pull the code from http://github.com/adrianco/rs-tesla-telemetry.
 
-![new project](http://github.com/adrianco/rs-tesla-telemetry/screenshots/newproject)
+![new project](http://github.com/adrianco/rs-tesla-telemetry/screenshots/newproject.png)
 
-![version control](http://github.com/adrianco/rs-tesla-telemetry/screenshots/versioncontrol)
+![version control](http://github.com/adrianco/rs-tesla-telemetry/screenshots/versioncontrol.png)
 
-![choose git](http://github.com/adrianco/rs-tesla-telemetry/screenshots/choosegit)
+![choose git](http://github.com/adrianco/rs-tesla-telemetry/screenshots/choosegit.png)
 
-![clone git repo](http://github.com/adrianco/rs-tesla-telemetry/screenshots/clonegitrepo)
+![clone git repo](http://github.com/adrianco/rs-tesla-telemetry/screenshots/clonegitrepo.png)
 
 Then open app.R and run it from RStudio, choosing the external option from the run menu, to open your web browser. Then adjust the web browser screen size and resolution until the UI looks good.
 
